@@ -1,0 +1,18 @@
+= Visão geral do registro de suporte
+:allow-uri-read: 
+
+
+O cadastro no suporte é necessário para receber suporte técnico específico para a implantação local do NetApp Console e suas soluções de storage e serviços de dados.
+
+
+
+[[support-registration-overview]]
+== Visão geral do registro de suporte
+
+Existem duas formas de registro para ativar o direito ao suporte:
+
+* Registrando o número de série da sua conta do NetApp Console (seu número de série de 20 dígitos 960xxxxxxxxx localizado na página de Recursos de Suporte no Console).
++
+Este ID serve como sua única identificação de assinatura de suporte para qualquer serviço dentro do Console. Cada conta do Console deve ser registrada.
+
+

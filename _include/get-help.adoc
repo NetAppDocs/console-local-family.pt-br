@@ -1,0 +1,26 @@
+= Utilize opções de autoatendimento
+:allow-uri-read: 
+
+
+NetApp oferece suporte para NetApp Console implantação local de diversas maneiras. Opções extensas e gratuitas de autoatendimento estão disponíveis 24 horas por dia, 7 dias por semana, como artigos da base de conhecimento (KB) e um fórum da comunidade. Seu registro de suporte inclui suporte técnico remoto por meio de sistema de tickets online.
+
+
+
+[[use-self-support-options]]
+== Utilize opções de autoatendimento
+
+Essas opções estão disponíveis gratuitamente, 24 horas por dia, 7 dias por semana:
+
+* Documentação
++
+A documentação do NetApp Console que você está visualizando no momento.
+
+* https://kb.netapp.com/Cloud/BlueXP["Base de conhecimento"^]
++
+Pesquise na base de conhecimento da NetApp para encontrar artigos úteis que o ajudarão a solucionar problemas.
+
+* http://community.netapp.com/["Comunidades"^]
++
+Participe da comunidade NetApp Console para acompanhar discussões em andamento ou criar novas.
+
+
